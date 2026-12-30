@@ -1,0 +1,14 @@
+{
+  "note": "counts of abstract families of subsets, not a sampling distribution",
+  "checked": 65536,
+  "violations": 0,
+  "full_then_binary": {
+    "II": 2,
+    "PP": 254,
+    "PR": 3810,
+    "PU": 30,
+    "RR": 61214,
+    "RU": 218,
+    "UU": 8
+  }
+}

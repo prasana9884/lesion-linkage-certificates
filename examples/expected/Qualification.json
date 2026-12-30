@@ -1,0 +1,228 @@
+{
+  "distinct_pose_label_tasks": 55,
+  "matching_pairs_checked": 120,
+  "arm_checks": 220,
+  "legacy_byte_agreement": 110,
+  "corruptions_rejected": [
+    [
+      "removed forced edge",
+      "matching"
+    ],
+    [
+      "false weight",
+      "invalid weights"
+    ],
+    [
+      "one omitted subcell",
+      "missing subbox"
+    ],
+    [
+      "missing root conflict",
+      "unexcluded matching"
+    ]
+  ],
+  "closed_band_coincident": [
+    [
+      "A",
+      {
+        "full": 1,
+        "U": 0,
+        "R": 0,
+        "P": 1,
+        "switch": 0,
+        "boxes": 1,
+        "verify_nodes": 0
+      }
+    ],
+    [
+      "B",
+      {
+        "full": 1,
+        "U": 0,
+        "R": 0,
+        "P": 1,
+        "switch": 0,
+        "boxes": 1,
+        "verify_nodes": 0
+      }
+    ],
+    [
+      "C",
+      {
+        "full": 1,
+        "U": 0,
+        "R": 0,
+        "P": 1,
+        "switch": 0,
+        "boxes": 1,
+        "verify_nodes": 0
+      }
+    ],
+    [
+      "D",
+      {
+        "full": 1,
+        "U": 0,
+        "R": 0,
+        "P": 1,
+        "switch": 0,
+        "boxes": 1,
+        "verify_nodes": 0
+      }
+    ]
+  ],
+  "partial_analytical": [
+    {
+      "example": "names",
+      "method": "A",
+      "start_end_upper": [
+        "16",
+        "18",
+        "18"
+      ],
+      "verified": {
+        "full": 0,
+        "U": 0,
+        "R": 1,
+        "P": 1,
+        "switch": 1,
+        "boxes": 1,
+        "verify_nodes": 6
+      }
+    },
+    {
+      "example": "names",
+      "method": "B",
+      "start_end_upper": [
+        "16",
+        "18",
+        "18"
+      ],
+      "verified": {
+        "full": 0,
+        "U": 0,
+        "R": 1,
+        "P": 1,
+        "switch": 1,
+        "boxes": 1,
+        "verify_nodes": 6
+      }
+    },
+    {
+      "example": "names",
+      "method": "C",
+      "start_end_upper": [
+        "16",
+        "18",
+        "18"
+      ],
+      "verified": {
+        "full": 0,
+        "U": 0,
+        "R": 1,
+        "P": 1,
+        "switch": 1,
+        "boxes": 1,
+        "verify_nodes": 6
+      }
+    },
+    {
+      "example": "names",
+      "method": "D",
+      "start_end_upper": [
+        "16",
+        "18",
+        "18"
+      ],
+      "verified": {
+        "full": 0,
+        "U": 0,
+        "R": 1,
+        "P": 1,
+        "switch": 1,
+        "boxes": 1,
+        "verify_nodes": 6
+      }
+    },
+    {
+      "example": "nonmonotonicity",
+      "method": "A",
+      "start_end_upper": [
+        "9",
+        "9",
+        "25"
+      ],
+      "verified": {
+        "full": 0,
+        "U": 0,
+        "R": 0,
+        "P": 1,
+        "switch": 0,
+        "boxes": 36,
+        "verify_nodes": 0
+      }
+    },
+    {
+      "example": "nonmonotonicity",
+      "method": "B",
+      "start_end_upper": [
+        "9",
+        "9",
+        "25"
+      ],
+      "verified": {
+        "full": 0,
+        "U": 0,
+        "R": 0,
+        "P": 1,
+        "switch": 0,
+        "boxes": 36,
+        "verify_nodes": 0
+      }
+    },
+    {
+      "example": "nonmonotonicity",
+      "method": "C",
+      "start_end_upper": [
+        "9",
+        "9",
+        "25"
+      ],
+      "verified": {
+        "full": 0,
+        "U": 0,
+        "R": 0,
+        "P": 1,
+        "switch": 0,
+        "boxes": 36,
+        "verify_nodes": 0
+      }
+    },
+    {
+      "example": "nonmonotonicity",
+      "method": "D",
+      "start_end_upper": [
+        "9",
+        "9",
+        "25"
+      ],
+      "verified": {
+        "full": 0,
+        "U": 0,
+        "R": 0,
+        "P": 1,
+        "switch": 0,
+        "boxes": 36,
+        "verify_nodes": 0
+      }
+    }
+  ],
+  "disagreements": 0,
+  "path_coverage": {
+    "residual_calls": 42,
+    "filter_calls": 54,
+    "sat_calls": 130,
+    "support_clauses": 56,
+    "sat_unsat": 74
+  }
+}
